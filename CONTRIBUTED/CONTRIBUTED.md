@@ -3,12 +3,12 @@
 # 社区贡献记录表
 
 [**[简体中文]**](CONTRIBUTED.md)
-[**[繁體中文]**](CONTRIBUTED_zh-TW.md)
-[**[English]**](CONTRIBUTED_en-US.md)
-[**[Français]**](CONTRIBUTED_fr-FR.md)
-[**[日本語]**](CONTRIBUTED_ja-JP.md)
-[**[한국어]**](CONTRIBUTED_ko-KR.md)
-[**[Русский]**](CONTRIBUTED_ru-RU.md)
+[**[繁體中文]**](CONTRIBUTED.zh-TW.md)
+[**[English]**](CONTRIBUTED.en-US.md)
+[**[Français]**](CONTRIBUTED.fr-FR.md)
+[**[日本語]**](CONTRIBUTED.ja-JP.md)
+[**[한국어]**](CONTRIBUTED.ko-KR.md)
+[**[Русский]**](CONTRIBUTED.ru-RU.md)
 
 ---
 

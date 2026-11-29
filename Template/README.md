@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/License-which-yellow)](./LICENSE)
 
 [English] |
-[简体中文](./README_zh-CN.md)
+[简体中文](./README.zh-CN.md)
 
 </div>
 

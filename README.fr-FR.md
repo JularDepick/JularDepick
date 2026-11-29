@@ -3,12 +3,12 @@
 <div align="center">
 
 [**[简体中文]**](README.md)
-[**[繁體中文]**](README_zh-TW.md)
-[**[English]**](README_en-US.md)
-[**[Français]**](README_fr-FR.md)
-[**[日本語]**](README_ja-JP.md)
-[**[한국어]**](README_ko-KR.md)
-[**[Русский]**](README_ru-RU.md)
+[**[繁體中文]**](README.zh-TW.md)
+[**[English]**](README.en-US.md)
+[**[Français]**](README.fr-FR.md)
+[**[日本語]**](README.ja-JP.md)
+[**[한국어]**](README.ko-KR.md)
+[**[Русский]**](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -46,7 +46,7 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-> Vous voulez voir mon parcours d'apprentissage de la stack technique ? [Cliquez ici pour les détails](TechStack/README_fr-FR.md)
+> Vous voulez voir mon parcours d'apprentissage de la stack technique ? [Cliquez ici pour les détails](TechStack/README.fr-FR.md)
 
 
 ## Qui je suis 👻
@@ -154,7 +154,7 @@
 - Collection de plugins DSH sélectionnés : https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - Plugin de skins/papiers peints/packs de thèmes DSH : https://github.com/RevolutionLA/dsh-dream-skin
 
-> Voir les [registres de contributions communautaires](./CONTRIBUTED/CONTRIBUTED_fr-FR.md) pour le détail des contributions.
+> Voir les [registres de contributions communautaires](./CONTRIBUTED/CONTRIBUTED.fr-FR.md) pour le détail des contributions.
 
 </details>
 

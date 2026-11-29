@@ -3,12 +3,12 @@
 <div align="center">
 
 [**[简体中文]**](README.md)
-[**[繁體中文]**](README_zh-TW.md)
-[**[English]**](README_en-US.md)
-[**[Français]**](README_fr-FR.md)
-[**[日本語]**](README_ja-JP.md)
-[**[한국어]**](README_ko-KR.md)
-[**[Русский]**](README_ru-RU.md)
+[**[繁體中文]**](README.zh-TW.md)
+[**[English]**](README.en-US.md)
+[**[Français]**](README.fr-FR.md)
+[**[日本語]**](README.ja-JP.md)
+[**[한국어]**](README.ko-KR.md)
+[**[Русский]**](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -46,7 +46,7 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-> 제 기술 스택 학습 로드맵을 보고 싶으신가요? [여기를 클릭해서 자세한 정보 확인](TechStack/README_ko-KR.md)
+> 제 기술 스택 학습 로드맵을 보고 싶으신가요? [여기를 클릭해서 자세한 정보 확인](TechStack/README.ko-KR.md)
 
 
 ## 저에 대해 👻
@@ -154,7 +154,7 @@
 - DSH 엄선 플러그인 모음: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH 스킨/배경화면/테마 팩 플러그인: https://github.com/RevolutionLA/dsh-dream-skin
 
-> 자세한 기여 내용은 [커뮤니티 기여 기록](./CONTRIBUTED/CONTRIBUTED_ko-KR.md)을 참조하세요.
+> 자세한 기여 내용은 [커뮤니티 기여 기록](./CONTRIBUTED/CONTRIBUTED.ko-KR.md)을 참조하세요.
 
 </details>
 

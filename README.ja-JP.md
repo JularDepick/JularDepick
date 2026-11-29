@@ -3,12 +3,12 @@
 <div align="center">
 
 [**[简体中文]**](README.md)
-[**[繁體中文]**](README_zh-TW.md)
-[**[English]**](README_en-US.md)
-[**[Français]**](README_fr-FR.md)
-[**[日本語]**](README_ja-JP.md)
-[**[한국어]**](README_ko-KR.md)
-[**[Русский]**](README_ru-RU.md)
+[**[繁體中文]**](README.zh-TW.md)
+[**[English]**](README.en-US.md)
+[**[Français]**](README.fr-FR.md)
+[**[日本語]**](README.ja-JP.md)
+[**[한국어]**](README.ko-KR.md)
+[**[Русский]**](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -46,7 +46,7 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-> 私の技術スタック学習ロードマップを見たいですか？[こちらをクリックして詳細を確認](TechStack/README_ja-JP.md)
+> 私の技術スタック学習ロードマップを見たいですか？[こちらをクリックして詳細を確認](TechStack/README.ja-JP.md)
 
 
 ## 私について 👻
@@ -154,7 +154,7 @@
 - DSH厳選プラグイン集: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSHスキン/壁紙/テーマパックプラグイン: https://github.com/RevolutionLA/dsh-dream-skin
 
-> 具体的な貢献内容は[コミュニティ貢献記録](./CONTRIBUTED/CONTRIBUTED_ja-JP.md)を参照。
+> 具体的な貢献内容は[コミュニティ貢献記録](./CONTRIBUTED/CONTRIBUTED.ja-JP.md)を参照。
 
 </details>
 

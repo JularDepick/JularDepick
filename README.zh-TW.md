@@ -3,12 +3,12 @@
 <div align="center">
 
 [**[简体中文]**](README.md)
-[**[繁體中文]**](README_zh-TW.md)
-[**[English]**](README_en-US.md)
-[**[Français]**](README_fr-FR.md)
-[**[日本語]**](README_ja-JP.md)
-[**[한국어]**](README_ko-KR.md)
-[**[Русский]**](README_ru-RU.md)
+[**[繁體中文]**](README.zh-TW.md)
+[**[English]**](README.en-US.md)
+[**[Français]**](README.fr-FR.md)
+[**[日本語]**](README.ja-JP.md)
+[**[한국어]**](README.ko-KR.md)
+[**[Русский]**](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -46,7 +46,7 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-> 想要參考我的技術棧學習路線？[點擊這裡去查看詳細資訊](TechStack/README_zh-TW.md)
+> 想要參考我的技術棧學習路線？[點擊這裡去查看詳細資訊](TechStack/README.zh-TW.md)
 
 
 ## 我的身份 👻
@@ -154,7 +154,7 @@
 - DSH精選外掛合集: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH換膚/壁紙/主題包外掛: https://github.com/RevolutionLA/dsh-dream-skin
 
-> 具體貢獻內容詳見 [社區貢獻記錄表](./CONTRIBUTED/CONTRIBUTED_zh-TW.md)
+> 具體貢獻內容詳見 [社區貢獻記錄表](./CONTRIBUTED/CONTRIBUTED.zh-TW.md)
 
 </details>
 

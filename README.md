@@ -3,12 +3,12 @@
 <div align="center">
 
 [**[简体中文]**](README.md)
-[**[繁體中文]**](README_zh-TW.md)
-[**[English]**](README_en-US.md)
-[**[Français]**](README_fr-FR.md)
-[**[日本語]**](README_ja-JP.md)
-[**[한국어]**](README_ko-KR.md)
-[**[Русский]**](README_ru-RU.md)
+[**[繁體中文]**](README.zh-TW.md)
+[**[English]**](README.en-US.md)
+[**[Français]**](README.fr-FR.md)
+[**[日本語]**](README.ja-JP.md)
+[**[한국어]**](README.ko-KR.md)
+[**[Русский]**](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
