@@ -6,7 +6,7 @@
 [![Copyright](https://img.shields.io/badge/Copyright-JularDepick-0066AA)](./COPYRIGHT)
 [![License](https://img.shields.io/badge/License-which-yellow)](./LICENSE)
 
-[English] |
+**[English]** |
 [简体中文](./README.zh-CN.md)
 
 </div>

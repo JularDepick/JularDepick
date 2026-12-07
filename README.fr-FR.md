@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[**[简体中文]**](README.md)
-[**[繁體中文]**](README.zh-TW.md)
-[**[English]**](README.en-US.md)
-[**[Français]**](README.fr-FR.md)
-[**[日本語]**](README.ja-JP.md)
-[**[한국어]**](README.ko-KR.md)
-[**[Русский]**](README.ru-RU.md)
+[简体中文](README.md)
+[繁體中文](README.zh-TW.md)
+[English](README.en-US.md)
+**[Français]**
+[日本語](README.ja-JP.md)
+[한국어](README.ko-KR.md)
+[Русский](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -153,6 +153,7 @@
 - Collection de compétences Agent sélectionnées : https://github.com/sickn33/agentic-awesome-skills
 - Collection de plugins DSH sélectionnés : https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - Plugin de skins/papiers peints/packs de thèmes DSH : https://github.com/RevolutionLA/dsh-dream-skin
+- Proxy inverse haute performance et orchestrateur de conteneurs auto-hébergé : https://github.com/yusing/godoxy
 
 > Voir les [registres de contributions communautaires](./CONTRIBUTED/CONTRIBUTED.fr-FR.md) pour le détail des contributions.
 

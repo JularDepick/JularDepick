@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[**[简体中文]**](README.md)
-[**[繁體中文]**](README.zh-TW.md)
-[**[English]**](README.en-US.md)
-[**[Français]**](README.fr-FR.md)
-[**[日本語]**](README.ja-JP.md)
-[**[한국어]**](README.ko-KR.md)
-[**[Русский]**](README.ru-RU.md)
+[简体中文](README.md)
+[繁體中文](README.zh-TW.md)
+[English](README.en-US.md)
+[Français](README.fr-FR.md)
+[日本語](README.ja-JP.md)
+**[한국어]**
+[Русский](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -153,6 +153,7 @@
 - Agent 엄선 스킬 모음: https://github.com/sickn33/agentic-awesome-skills
 - DSH 엄선 플러그인 모음: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH 스킨/배경화면/테마 팩 플러그인: https://github.com/RevolutionLA/dsh-dream-skin
+- 고성능 리버스 프록시 및 셀프 호스팅 컨테이너 오케스트레이터: https://github.com/yusing/godoxy
 
 > 자세한 기여 내용은 [커뮤니티 기여 기록](./CONTRIBUTED/CONTRIBUTED.ko-KR.md)을 참조하세요.
 

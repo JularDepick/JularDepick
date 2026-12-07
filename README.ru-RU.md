@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[**[简体中文]**](README.md)
-[**[繁體中文]**](README.zh-TW.md)
-[**[English]**](README.en-US.md)
-[**[Français]**](README.fr-FR.md)
-[**[日本語]**](README.ja-JP.md)
-[**[한국어]**](README.ko-KR.md)
-[**[Русский]**](README.ru-RU.md)
+[简体中文](README.md)
+[繁體中文](README.zh-TW.md)
+[English](README.en-US.md)
+[Français](README.fr-FR.md)
+[日本語](README.ja-JP.md)
+[한국어](README.ko-KR.md)
+**[Русский]**
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -153,6 +153,7 @@
 - Коллекция избранных навыков Agent: https://github.com/sickn33/agentic-awesome-skills
 - Коллекция избранных плагинов DSH: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - Плагин скинов/обоев/тематических пакетов DSH: https://github.com/RevolutionLA/dsh-dream-skin
+- Высокопроизводительный обратный прокси и самохостинговый оркестратор контейнеров: https://github.com/yusing/godoxy
 
 > Подробности вклада см. в [таблице записей о вкладе в сообщество](./CONTRIBUTED/CONTRIBUTED.ru-RU.md).
 

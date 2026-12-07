@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[**[简体中文]**](README.md)
-[**[繁體中文]**](README.zh-TW.md)
-[**[English]**](README.en-US.md)
-[**[Français]**](README.fr-FR.md)
-[**[日本語]**](README.ja-JP.md)
-[**[한국어]**](README.ko-KR.md)
-[**[Русский]**](README.ru-RU.md)
+**[简体中文]**
+[繁體中文](README.zh-TW.md)
+[English](README.en-US.md)
+[Français](README.fr-FR.md)
+[日本語](README.ja-JP.md)
+[한국어](README.ko-KR.md)
+[Русский](README.ru-RU.md)
 
 </div>
 

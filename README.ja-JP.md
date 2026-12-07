@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[**[简体中文]**](README.md)
-[**[繁體中文]**](README.zh-TW.md)
-[**[English]**](README.en-US.md)
-[**[Français]**](README.fr-FR.md)
-[**[日本語]**](README.ja-JP.md)
-[**[한국어]**](README.ko-KR.md)
-[**[Русский]**](README.ru-RU.md)
+[简体中文](README.md)
+[繁體中文](README.zh-TW.md)
+[English](README.en-US.md)
+[Français](README.fr-FR.md)
+**[日本語]**
+[한국어](README.ko-KR.md)
+[Русский](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -153,6 +153,7 @@
 - Agent厳選スキル集: https://github.com/sickn33/agentic-awesome-skills
 - DSH厳選プラグイン集: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSHスキン/壁紙/テーマパックプラグイン: https://github.com/RevolutionLA/dsh-dream-skin
+- 高性能リバースプロキシとセルフホスト型コンテナオーケストレーター: https://github.com/yusing/godoxy
 
 > 具体的な貢献内容は[コミュニティ貢献記録](./CONTRIBUTED/CONTRIBUTED.ja-JP.md)を参照。
 

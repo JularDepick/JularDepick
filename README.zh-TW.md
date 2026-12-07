@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[**[简体中文]**](README.md)
-[**[繁體中文]**](README.zh-TW.md)
-[**[English]**](README.en-US.md)
-[**[Français]**](README.fr-FR.md)
-[**[日本語]**](README.ja-JP.md)
-[**[한국어]**](README.ko-KR.md)
-[**[Русский]**](README.ru-RU.md)
+[简体中文](README.md)
+**[繁體中文]**
+[English](README.en-US.md)
+[Français](README.fr-FR.md)
+[日本語](README.ja-JP.md)
+[한국어](README.ko-KR.md)
+[Русский](README.ru-RU.md)
 
 <img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
@@ -153,6 +153,7 @@
 - Agent精選技能合集: https://github.com/sickn33/agentic-awesome-skills
 - DSH精選外掛合集: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH換膚/壁紙/主題包外掛: https://github.com/RevolutionLA/dsh-dream-skin
+- 高效能反向代理與自架容器編排器: https://github.com/yusing/godoxy
 
 > 具體貢獻內容詳見 [社區貢獻記錄表](./CONTRIBUTED/CONTRIBUTED.zh-TW.md)
 
