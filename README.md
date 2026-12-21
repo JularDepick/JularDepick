@@ -21,87 +21,63 @@
 
 <table>
 <tr>
-  <td>
-    <table>
-    <tr><td><a href="https://github.com/JularDepick/AGENTS.md-Best-Practices">AGENTS.md-Best-Practices</a></td></tr>
-    <tr><td>A best practice for universal prompts that comply with the AGENTS.md open specification.</td></tr>
-    <tr><td>
-      <img src="https://img.shields.io/github/stars/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
-      <img src="https://img.shields.io/github/license/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/top/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/code-size/JularDepick/AGENTS.md-Best-Practices?label=code&style=flat-square"/>
-      <img src="https://img.shields.io/github/repo-size/JularDepick/AGENTS.md-Best-Practices?label=size&style=flat-square"/>
-    </td></tr>
-    </table>
+  <td width="50%" valign="top">
+    <a href="https://github.com/JularDepick/AGENTS.md-Best-Practices"><strong>AGENTS.md-Best-Practices</strong></a><br/>
+    A best practice for universal prompts that comply with the AGENTS.md open specification.<br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/AGENTS.md-Best-Practices?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/AGENTS.md-Best-Practices?label=size&amp;style=flat-square"/>
   </td>
-  <td>
-    <table>
-    <tr><td><a href="https://github.com/JularDepick/Agent-Video-Driver.SKILL">Agent-Video-Driver.SKILL</a></td></tr>
-    <tr><td>A SKILL that enables your agent to generate videos using script-based tools, without the need for video models.</td></tr>
-    <tr><td>
-      <img src="https://img.shields.io/github/stars/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
-      <img src="https://img.shields.io/github/license/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/top/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/code-size/JularDepick/Agent-Video-Driver.SKILL?label=code&style=flat-square"/>
-      <img src="https://img.shields.io/github/repo-size/JularDepick/Agent-Video-Driver.SKILL?label=size&style=flat-square"/>
-    </td></tr>
-    </table>
+  <td width="50%" valign="top">
+    <a href="https://github.com/JularDepick/Agent-Video-Driver.SKILL"><strong>Agent-Video-Driver.SKILL</strong></a><br/>
+    A SKILL that enables your agent to generate videos using script-based tools, without the need for video models.<br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/Agent-Video-Driver.SKILL?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/Agent-Video-Driver.SKILL?label=size&amp;style=flat-square"/>
   </td>
 </tr>
 <tr>
-  <td>
-    <table>
-    <tr><td><a href="https://github.com/JularDepick/dsh-wakatime-plugin">dsh-wakatime-plugin</a></td></tr>
-    <tr><td>A plugin for dsh: quantify every dsh Agent interaction as a visualized performance metric and automatically sync it to WakaTime -- use data to showcase your productivity with Agent.</td></tr>
-    <tr><td>
-      <img src="https://img.shields.io/github/stars/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
-      <img src="https://img.shields.io/github/license/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/top/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/code-size/JularDepick/dsh-wakatime-plugin?label=code&style=flat-square"/>
-      <img src="https://img.shields.io/github/repo-size/JularDepick/dsh-wakatime-plugin?label=size&style=flat-square"/>
-    </td></tr>
-    </table>
+  <td width="50%" valign="top">
+    <a href="https://github.com/JularDepick/dsh-wakatime-plugin"><strong>dsh-wakatime-plugin</strong></a><br/>
+    A plugin for dsh: quantify every dsh Agent interaction as a visualized performance metric and automatically sync it to WakaTime -- use data to showcase your productivity with Agent.<br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/dsh-wakatime-plugin?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/dsh-wakatime-plugin?label=size&amp;style=flat-square"/>
   </td>
-  <td>
-    <table>
-    <tr><td><a href="https://github.com/JularDepick/Devil-Bone-Gambler">Devil-Bone-Gambler</a></td></tr>
-    <tr><td>A Minecraft mod that grants random rewards or penalties upon rolling a dice. All returns depend on your bet and your luck.</td></tr>
-    <tr><td>
-      <img src="https://img.shields.io/github/stars/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
-      <img src="https://img.shields.io/github/license/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/top/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/code-size/JularDepick/Devil-Bone-Gambler?label=code&style=flat-square"/>
-      <img src="https://img.shields.io/github/repo-size/JularDepick/Devil-Bone-Gambler?label=size&style=flat-square"/>
-    </td></tr>
-    </table>
+  <td width="50%" valign="top">
+    <a href="https://github.com/JularDepick/Devil-Bone-Gambler"><strong>Devil-Bone-Gambler</strong></a><br/>
+    A Minecraft mod that grants random rewards or penalties upon rolling a dice. All returns depend on your bet and your luck.<br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/Devil-Bone-Gambler?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/Devil-Bone-Gambler?label=size&amp;style=flat-square"/>
   </td>
 </tr>
 <tr>
-  <td>
-    <table>
-    <tr><td><a href="https://github.com/JularDepick/TACZ-Enhanced-Patch">TACZ-Enhanced-Patch</a></td></tr>
-    <tr><td>A Minecraft mod which is an enhanced patch for the TACZ mod. It constrains the behavior of the original mod to prevent the combat power system from collapsing, while providing extended gameplay features that the original mod lacks.</td></tr>
-    <tr><td>
-      <img src="https://img.shields.io/github/stars/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
-      <img src="https://img.shields.io/github/license/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/top/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/code-size/JularDepick/TACZ-Enhanced-Patch?label=code&style=flat-square"/>
-      <img src="https://img.shields.io/github/repo-size/JularDepick/TACZ-Enhanced-Patch?label=size&style=flat-square"/>
-    </td></tr>
-    </table>
+  <td width="50%" valign="top">
+    <a href="https://github.com/JularDepick/TACZ-Enhanced-Patch"><strong>TACZ-Enhanced-Patch</strong></a><br/>
+    A Minecraft mod which is an enhanced patch for the TACZ mod. It constrains the behavior of the original mod to prevent the combat power system from collapsing, while providing extended gameplay features that the original mod lacks.<br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/TACZ-Enhanced-Patch?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/TACZ-Enhanced-Patch?label=size&amp;style=flat-square"/>
   </td>
-  <td>
-    <table>
-    <tr><td><a href="https://github.com/JularDepick/Virtual-Redstone-Wire">Virtual-Redstone-Wire</a></td></tr>
-    <tr><td>A Minecraft mod for long-distance redstone signal transmission that does not rely on physical redstone blocks, supporting one-to-one, one-to-many, and many-to-one connections.</td></tr>
-    <tr><td>
-      <img src="https://img.shields.io/github/stars/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
-      <img src="https://img.shields.io/github/license/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/top/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
-      <img src="https://img.shields.io/github/languages/code-size/JularDepick/Virtual-Redstone-Wire?label=code&style=flat-square"/>
-      <img src="https://img.shields.io/github/repo-size/JularDepick/Virtual-Redstone-Wire?label=size&style=flat-square"/>
-    </td></tr>
-    </table>
+  <td width="50%" valign="top">
+    <a href="https://github.com/JularDepick/Virtual-Redstone-Wire"><strong>Virtual-Redstone-Wire</strong></a><br/>
+    A Minecraft mod for long-distance redstone signal transmission that does not rely on physical redstone blocks, supporting one-to-one, one-to-many, and many-to-one connections.<br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/Virtual-Redstone-Wire?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/Virtual-Redstone-Wire?label=size&amp;style=flat-square"/>
   </td>
 </tr>
 </table>
