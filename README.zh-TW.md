@@ -22,8 +22,8 @@
 <table>
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/AGENTS.md-Best-Practices"><strong>AGENTS.md-Best-Practices</strong></a><br/>
-    A best practice for universal prompts that comply with the AGENTS.md open specification.<br/>
+    <a href="https://github.com/JularDepick/AGENTS.md-Best-Practices"><strong>AGENTS.md-Best-Practices</strong></a><br/><br/>
+    A best practice for universal prompts that comply with the AGENTS.md open specification.<br/><br/>
     <img src="https://img.shields.io/github/stars/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
@@ -31,8 +31,8 @@
     <img src="https://img.shields.io/github/repo-size/JularDepick/AGENTS.md-Best-Practices?label=size&amp;style=flat-square"/>
   </td>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/Agent-Video-Driver.SKILL"><strong>Agent-Video-Driver.SKILL</strong></a><br/>
-    A SKILL that enables your agent to generate videos using script-based tools, without the need for video models.<br/>
+    <a href="https://github.com/JularDepick/Agent-Video-Driver.SKILL"><strong>Agent-Video-Driver.SKILL</strong></a><br/><br/>
+    A SKILL that enables your agent to generate videos using script-based tools, without the need for video models.<br/><br/>
     <img src="https://img.shields.io/github/stars/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
@@ -42,8 +42,8 @@
 </tr>
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/dsh-wakatime-plugin"><strong>dsh-wakatime-plugin</strong></a><br/>
-    A plugin for dsh: quantify every dsh Agent interaction as a visualized performance metric and automatically sync it to WakaTime -- use data to showcase your productivity with Agent.<br/>
+    <a href="https://github.com/JularDepick/dsh-wakatime-plugin"><strong>dsh-wakatime-plugin</strong></a><br/><br/>
+    A plugin for dsh: quantify every dsh Agent interaction as a visualized performance metric and automatically sync it to WakaTime -- use data to showcase your productivity with Agent.<br/><br/>
     <img src="https://img.shields.io/github/stars/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
@@ -51,8 +51,8 @@
     <img src="https://img.shields.io/github/repo-size/JularDepick/dsh-wakatime-plugin?label=size&amp;style=flat-square"/>
   </td>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/Devil-Bone-Gambler"><strong>Devil-Bone-Gambler</strong></a><br/>
-    A Minecraft mod that grants random rewards or penalties upon rolling a dice. All returns depend on your bet and your luck.<br/>
+    <a href="https://github.com/JularDepick/Devil-Bone-Gambler"><strong>Devil-Bone-Gambler</strong></a><br/><br/>
+    A Minecraft mod that grants random rewards or penalties upon rolling a dice. All returns depend on your bet and your luck.<br/><br/>
     <img src="https://img.shields.io/github/stars/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
@@ -62,8 +62,8 @@
 </tr>
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/TACZ-Enhanced-Patch"><strong>TACZ-Enhanced-Patch</strong></a><br/>
-    A Minecraft mod which is an enhanced patch for the TACZ mod. It constrains the behavior of the original mod to prevent the combat power system from collapsing, while providing extended gameplay features that the original mod lacks.<br/>
+    <a href="https://github.com/JularDepick/TACZ-Enhanced-Patch"><strong>TACZ-Enhanced-Patch</strong></a><br/><br/>
+    A Minecraft mod which is an enhanced patch for the TACZ mod. It constrains the behavior of the original mod to prevent the combat power system from collapsing, while providing extended gameplay features that the original mod lacks.<br/><br/>
     <img src="https://img.shields.io/github/stars/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
@@ -71,8 +71,8 @@
     <img src="https://img.shields.io/github/repo-size/JularDepick/TACZ-Enhanced-Patch?label=size&amp;style=flat-square"/>
   </td>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/Virtual-Redstone-Wire"><strong>Virtual-Redstone-Wire</strong></a><br/>
-    A Minecraft mod for long-distance redstone signal transmission that does not rely on physical redstone blocks, supporting one-to-one, one-to-many, and many-to-one connections.<br/>
+    <a href="https://github.com/JularDepick/Virtual-Redstone-Wire"><strong>Virtual-Redstone-Wire</strong></a><br/><br/>
+    A Minecraft mod for long-distance redstone signal transmission that does not rely on physical redstone blocks, supporting one-to-one, one-to-many, and many-to-one connections.<br/><br/>
     <img src="https://img.shields.io/github/stars/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
@@ -123,7 +123,7 @@
 </ul>
 
 
-## 關聯連結
+## 關聯連結 🔗
 
 <div align="center">
 
