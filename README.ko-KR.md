@@ -22,13 +22,13 @@
 <table>
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/JularDepick/AGENTS.md-Best-Practices"><strong>AGENTS.md-Best-Practices</strong></a><br/><br/>
-    A best practice for universal prompts that comply with the AGENTS.md open specification.<br/><br/>
-    <img src="https://img.shields.io/github/stars/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
-    <img src="https://img.shields.io/github/license/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
-    <img src="https://img.shields.io/github/languages/top/JularDepick/AGENTS.md-Best-Practices?style=flat-square"/>
-    <img src="https://img.shields.io/github/languages/code-size/JularDepick/AGENTS.md-Best-Practices?label=code&amp;style=flat-square"/>
-    <img src="https://img.shields.io/github/repo-size/JularDepick/AGENTS.md-Best-Practices?label=size&amp;style=flat-square"/>
+    <a href="https://github.com/JularDepick/agent-practice-theory"><strong>agent-practice-theory</strong></a><br/><br/>
+    Practical experience and theoretical assets in collaboration with Agent.<br/><br/>
+    <img src="https://img.shields.io/github/stars/JularDepick/agent-practice-theory?style=flat-square"/>
+    <img src="https://img.shields.io/github/license/JularDepick/agent-practice-theory?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/top/JularDepick/agent-practice-theory?style=flat-square"/>
+    <img src="https://img.shields.io/github/languages/code-size/JularDepick/agent-practice-theory?label=code&amp;style=flat-square"/>
+    <img src="https://img.shields.io/github/repo-size/JularDepick/agent-practice-theory?label=size&amp;style=flat-square"/>
   </td>
   <td width="50%" valign="top">
     <a href="https://github.com/JularDepick/Agent-Video-Driver.SKILL"><strong>Agent-Video-Driver.SKILL</strong></a><br/><br/>

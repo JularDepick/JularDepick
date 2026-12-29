@@ -2,9 +2,9 @@
 
 # TITLE
 
-[![Version](https://img.shields.io/badge/Version-which-red)](https://github.com/JularDepick/JularDepick/tree/main)
-[![Copyright](https://img.shields.io/badge/Copyright-JularDepick-0066AA)](./COPYRIGHT)
-[![License](https://img.shields.io/badge/License-which-yellow)](./LICENSE)
+[![Version](https://img.shields.io/badge/Version-which-red?style=flat-square)](https://github.com/JularDepick/JularDepick/tree/main)
+[![Copyright](https://img.shields.io/badge/Copyright-JularDepick-0066AA?style=flat-square)](./COPYRIGHT)
+[![License](https://img.shields.io/badge/License-which-yellow?style=flat-square)](./LICENSE)
 
 **[English]** |
 [简体中文](./README.zh-CN.md)
@@ -12,12 +12,6 @@
 </div>
 
 ---
-
-## Directory Structure
-
-```
-```
-
 
 ## Copyright
 
