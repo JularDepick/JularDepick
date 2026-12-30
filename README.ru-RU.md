@@ -10,12 +10,17 @@
 [한국어](README.ko-KR.md)
 **[Русский]**
 
-<img src="https://api.visitorbadge.io/api/visitors?style=flat&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
+<img src="https://api.visitorbadge.io/api/visitors?style=flat-square&countColor=0066AA&label=Views&path=GitHub@JularDepick-JularDepick"/>
 
 [Я здесь](https://JularDepick.github.io/) | [Другой я](https://WencueCryforme.github.io/)
 
 </div>
 
+Статус: Пусть прошлое будет запечатано, а не развеяно ветром.
+
+> Bio: Your past should be archived rather than deleted.
+
+---
 
 ## Мои репозитории 😻
 
@@ -95,19 +100,19 @@
 
 ## Предпочитаемые лицензии 📄
 
-[![MIT](https://img.shields.io/badge/License-MIT-green)](./LICENSE/MIT)
-[![Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-yellow)](./LICENSE/Apache-2.0)
-[![AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-red)](./LICENSE/AGPL-3.0)
-[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange)](./LICENSE/MITNC-1.0)
+[![MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE/MIT)
+[![Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-yellow?style=flat-square)](./LICENSE/Apache-2.0)
+[![AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-red?style=flat-square)](./LICENSE/AGPL-3.0)
+[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange?style=flat-square)](./LICENSE/MITNC-1.0)
 
 
 ## Модели и инструменты Агентов, которые я использую 👾
 
-[![DeepSeek](https://img.shields.io/badge/DeepSeek-07f?style=flat&logo=deepseek&logoColor=white)](https://platform.deepseek.com)
+[![DeepSeek](https://img.shields.io/badge/DeepSeek-07f?style=flat-square&logo=deepseek&logoColor=white)](https://platform.deepseek.com)
 
-[![DeepSeek-Harness](https://img.shields.io/badge/DeepSeek--Harness-222?style=flat&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
-[![AstrBot](https://img.shields.io/badge/AstrBot-5ebbde?style=flat&logo=chatbot&logoColor=white)](https://github.com/AstrBotDevs/AstrBot)
-[![OpenCode](https://img.shields.io/badge/OpenCode-789?style=flat&logo=opencode&logoColor=white)](https://opencode.ai)
+[![DeepSeek-Harness](https://img.shields.io/badge/DeepSeek--Harness-222?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+[![AstrBot](https://img.shields.io/badge/AstrBot-5ebbde?style=flat-square&logo=chatbot&logoColor=white)](https://github.com/AstrBotDevs/AstrBot)
+[![OpenCode](https://img.shields.io/badge/OpenCode-789?style=flat-square&logo=opencode&logoColor=white)](https://opencode.ai)
 
 
 ## Поддержать меня ❤️
@@ -128,7 +133,7 @@
 <div align="center">
 
 [[Мои GitHub Pages]](https://JularDepick.github.io)
-[[Мой Gravatar]](https://gravatar.com/always488c662dea)
+[[Мой Gravatar]](https://gravatar.com/julardepick)
 [[Мой NPMJS]](https://www.npmjs.com/~julardepick)
 [[Мой CNB.COOL]](https://cnb.cool/u/JularDepick)
 [[Мой Gitee]](https://gitee.com/JularDepick)
