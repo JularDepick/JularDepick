@@ -30,6 +30,7 @@ Bio: Your past should be archived rather than deleted.
     <img src="https://img.shields.io/github/stars/JularDepick/agent-practice-theory?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/agent-practice-theory?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/agent-practice-theory?style=flat-square"/>
+    <br>
     <img src="https://img.shields.io/github/languages/code-size/JularDepick/agent-practice-theory?label=code&amp;style=flat-square"/>
     <img src="https://img.shields.io/github/repo-size/JularDepick/agent-practice-theory?label=size&amp;style=flat-square"/>
   </td>
@@ -39,6 +40,7 @@ Bio: Your past should be archived rather than deleted.
     <img src="https://img.shields.io/github/stars/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/Agent-Video-Driver.SKILL?style=flat-square"/>
+    <br>
     <img src="https://img.shields.io/github/languages/code-size/JularDepick/Agent-Video-Driver.SKILL?label=code&amp;style=flat-square"/>
     <img src="https://img.shields.io/github/repo-size/JularDepick/Agent-Video-Driver.SKILL?label=size&amp;style=flat-square"/>
   </td>
@@ -50,6 +52,7 @@ Bio: Your past should be archived rather than deleted.
     <img src="https://img.shields.io/github/stars/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/dsh-wakatime-plugin?style=flat-square"/>
+    <br>
     <img src="https://img.shields.io/github/languages/code-size/JularDepick/dsh-wakatime-plugin?label=code&amp;style=flat-square"/>
     <img src="https://img.shields.io/github/repo-size/JularDepick/dsh-wakatime-plugin?label=size&amp;style=flat-square"/>
   </td>
@@ -59,6 +62,7 @@ Bio: Your past should be archived rather than deleted.
     <img src="https://img.shields.io/github/stars/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/Devil-Bone-Gambler?style=flat-square"/>
+    <br>
     <img src="https://img.shields.io/github/languages/code-size/JularDepick/Devil-Bone-Gambler?label=code&amp;style=flat-square"/>
     <img src="https://img.shields.io/github/repo-size/JularDepick/Devil-Bone-Gambler?label=size&amp;style=flat-square"/>
   </td>
@@ -70,6 +74,7 @@ Bio: Your past should be archived rather than deleted.
     <img src="https://img.shields.io/github/stars/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/TACZ-Enhanced-Patch?style=flat-square"/>
+    <br>
     <img src="https://img.shields.io/github/languages/code-size/JularDepick/TACZ-Enhanced-Patch?label=code&amp;style=flat-square"/>
     <img src="https://img.shields.io/github/repo-size/JularDepick/TACZ-Enhanced-Patch?label=size&amp;style=flat-square"/>
   </td>
@@ -79,6 +84,7 @@ Bio: Your past should be archived rather than deleted.
     <img src="https://img.shields.io/github/stars/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
     <img src="https://img.shields.io/github/license/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
     <img src="https://img.shields.io/github/languages/top/JularDepick/Virtual-Redstone-Wire?style=flat-square"/>
+    <br>
     <img src="https://img.shields.io/github/languages/code-size/JularDepick/Virtual-Redstone-Wire?label=code&amp;style=flat-square"/>
     <img src="https://img.shields.io/github/repo-size/JularDepick/Virtual-Redstone-Wire?label=size&amp;style=flat-square"/>
   </td>
@@ -117,9 +123,9 @@ Bio: Your past should be archived rather than deleted.
 
 <ul>
 <li><details><summary><strong>WeChat Pay / Alipay (Mainland China)</strong></summary>
-<img src="Resource/image/rewardQR.png" height="200px"/>
-<img src="Resource/image/wechatpayQR.png" height="200px"/>
-<img src="Resource/image/alipay.jpg" height="200px"/>
+<img src="Resource/image/rewardQR.png" height="280px"/>
+<img src="Resource/image/wechatpayQR.png" height="280px"/>
+<img src="Resource/image/alipay.jpg" height="280px"/>
 </details></li>
 <li><a href="https://paypal.me/JularDepick" target="_blank"><strong>PayPal (Overseas)</strong></a>
 </li>
