@@ -16,7 +16,7 @@
 
 </div>
 
-> Bio: Que le passé soit scellé, non dispersé au vent.
+> Bio: Que le passé soit scellé, non dispersé au vent.<br>
 > Bio: Your past should be archived rather than deleted.
 
 ---
@@ -99,6 +99,7 @@
 - Collection de plugins DSH sélectionnés : https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - Plugin de skins/papiers peints/packs de thèmes DSH : https://github.com/RevolutionLA/dsh-dream-skin
 - Proxy inverse haute performance et orchestrateur de conteneurs auto-hébergé : https://github.com/yusing/godoxy
+- Passerelle multi-comptes qui proxy WorkBuddy en API compatible OpenAI : https://github.com/misakano7545/workbuddy2api-panel
 
 > Voir les [registres de contributions communautaires](./CONTRIBUTED/CONTRIBUTED.fr-FR.md) pour le détail des contributions.
 

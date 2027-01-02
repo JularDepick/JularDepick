@@ -16,7 +16,7 @@
 
 </div>
 
-> 签名: 岁月岁封勿随风。
+> 签名: 岁月岁封勿随风。<br>
 > Bio: Your past should be archived rather than deleted.
 
 ---
@@ -99,6 +99,7 @@
 - DSH精选插件合集: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH换肤/壁纸/主题包插件: https://github.com/RevolutionLA/dsh-dream-skin
 - 高性能反向代理和自托管容器编排器: https://github.com/yusing/godoxy
+- 把WorkBuddy代理成OpenAI兼容API的多账号网关: https://github.com/misakano7545/workbuddy2api-panel
 
 > 具体贡献内容详见 [社区贡献记录表](./CONTRIBUTED/CONTRIBUTED.md)
 

@@ -16,7 +16,7 @@
 
 </div>
 
-Bio: Your past should be archived rather than deleted.
+> Bio: Your past should be archived rather than deleted.
 
 ---
 
@@ -98,6 +98,7 @@ Bio: Your past should be archived rather than deleted.
 - DSH curated plugins collection: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH skin/wallpaper/theme pack plugin: https://github.com/RevolutionLA/dsh-dream-skin
 - High-performance reverse proxy and self-hosted container orchestrator: https://github.com/yusing/godoxy
+- Multi-account gateway that proxies WorkBuddy into an OpenAI-compatible API: https://github.com/misakano7545/workbuddy2api-panel
 
 > See [Community Contribution Records](./CONTRIBUTED/CONTRIBUTED.en-US.md) for contribution details.
 

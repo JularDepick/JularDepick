@@ -20,6 +20,7 @@
 | 2026-11-01 | [RevolutionLA/<br>dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) | Улучшен селектор пути<br>[PR#133](https://github.com/RevolutionLA/dsh-dream-skin/pull/133) | 1 |
 | 2026-11-05 | [awesome-dsh-plugin/<br>awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | Добавлен плагин<br>[JularDepick/<br>dsh-question-timeout-protection](https://github.com/JularDepick/dsh-question-timeout-protection) | 1 |
 | 2026-12-07 | [yusing/godoxy](https://github.com/yusing/godoxy) | Дополнена возможность перезаписи Location<br>[PR#309](https://github.com/yusing/godoxy/pull/309) | 1 |
+| 2026-12-28 | [misakano7545/<br>workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) | Дополнена функция ручной настройки ширины столбцов таблицы фронтенда<br>[PR#345](https://github.com/misakano7545/workbuddy2api-panel/pull/345) | 1 |
 
 </div>
 

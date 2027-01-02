@@ -16,7 +16,7 @@
 
 </div>
 
-> 상태메시지: 세월은 봉인해, 바람에 흩날리지 않게.
+> 상태메시지: 세월은 봉인해, 바람에 흩날리지 않게.<br>
 > Bio: Your past should be archived rather than deleted.
 
 ---
@@ -99,6 +99,7 @@
 - DSH 엄선 플러그인 모음: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSH 스킨/배경화면/테마 팩 플러그인: https://github.com/RevolutionLA/dsh-dream-skin
 - 고성능 리버스 프록시 및 셀프 호스팅 컨테이너 오케스트레이터: https://github.com/yusing/godoxy
+- WorkBuddy를 OpenAI 호환 API로 프록시하는 다중 계정 게이트웨이: https://github.com/misakano7545/workbuddy2api-panel
 
 > 자세한 기여 내용은 [커뮤니티 기여 기록](./CONTRIBUTED/CONTRIBUTED.ko-KR.md)을 참조하세요.
 

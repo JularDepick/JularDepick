@@ -16,7 +16,7 @@
 
 </div>
 
-> ひとこと：歳月は封じて、風に散らすな。
+> ひとこと：歳月は封じて、風に散らすな。<br>
 > Bio: Your past should be archived rather than deleted.
 
 ---
@@ -99,6 +99,7 @@
 - DSH厳選プラグイン集: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - DSHスキン/壁紙/テーマパックプラグイン: https://github.com/RevolutionLA/dsh-dream-skin
 - 高性能リバースプロキシとセルフホスト型コンテナオーケストレーター: https://github.com/yusing/godoxy
+- WorkBuddyをOpenAI互換APIにプロキシするマルチアカウントゲートウェイ: https://github.com/misakano7545/workbuddy2api-panel
 
 > 具体的な貢献内容は[コミュニティ貢献記録](./CONTRIBUTED/CONTRIBUTED.ja-JP.md)を参照。
 

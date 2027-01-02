@@ -16,7 +16,7 @@
 
 </div>
 
-> Статус: Пусть прошлое будет запечатано, а не развеяно ветром.
+> Статус: Пусть прошлое будет запечатано, а не развеяно ветром.<br>
 > Bio: Your past should be archived rather than deleted.
 
 ---
@@ -99,6 +99,7 @@
 - Коллекция избранных плагинов DSH: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - Плагин скинов/обоев/тематических пакетов DSH: https://github.com/RevolutionLA/dsh-dream-skin
 - Высокопроизводительный обратный прокси и самохостинговый оркестратор контейнеров: https://github.com/yusing/godoxy
+- Мультиаккаунтный шлюз, проксирующий WorkBuddy в OpenAI-совместимый API: https://github.com/misakano7545/workbuddy2api-panel
 
 > Подробности вклада см. в [таблице записей о вкладе в сообщество](./CONTRIBUTED/CONTRIBUTED.ru-RU.md).
 
